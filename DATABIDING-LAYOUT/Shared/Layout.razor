@@ -1,0 +1,17 @@
+@inherits LayoutComponentBase
+
+<div class="container-fluid ">
+    <div class="row min-vh-100">
+        <!-- Sidebar -->
+        <div class=" col-sm-12 col-md-2  text-white text-uppercase  text-center "
+            style="background-color: rgb(198, 111, 18);  padding-top: 180px;">
+            <img src="img/1.png" class="rounded-circle " style="height: 150px;" />
+            <Sidebar />
+        </div>
+
+        <!-- Content -->
+        <div class="col-sm-12 col-md-10  p-5 content-scroll">
+            @Body
+        </div>
+    </div>
+</div>

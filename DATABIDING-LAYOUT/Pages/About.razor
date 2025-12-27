@@ -1,0 +1,38 @@
+@page "/"
+@layout Layout
+
+<style>
+    .fab:hover {
+        background-color: rgb(198, 111, 18) !important;
+        cursor: pointer;
+        transform: all 0.5s;
+        
+    }
+</style>
+
+<h1 class="text-uppercase display-3 " style="margin-top: 150px; font-weight: 700; ">@profile.FullName <span style="color: rgb(198, 111, 18)">Taylor</span></h1>
+<h4 class="text-uppercase fs-5">@profile.Address <span style="color: rgb(198, 111, 18); text-decoration:  underline">@profile.Email</span></h4>
+<p class="mt-5 fs-5">@profile.Description</p>
+<div class="container mt-5">
+    <i class="fab fa-linkedin-in bg-dark text-white border border-1 border-dark rounded-circle p-3 me-4"
+        style="font-size: 40px;"></i>
+    <i class="fab fa-github bg-dark text-white border border-1 border-dark rounded-circle p-3 me-4"
+        style="font-size: 40px;"></i>
+    <i class="fab fa-twitter bg-dark text-white border border-1 border-dark rounded-circle p-3 me-4"
+        style="font-size: 40px;"></i>
+    <i class="fab fa-facebook-f bg-dark text-white border border-1 border-dark rounded-circle p-3 "
+        style="font-size: 40px; width: 60px;"></i>
+</div>
+
+
+@code {
+
+    Profile profile = new Profile
+    {
+        FullName = "Clarence ",
+        Address = "3542 Berry Street · Cheyenne Wells, CO 80810 · (317) 585-8468",
+        Description = "I am experienced in leveraging agile frameworks to provide a robust synopsis for high level overviews. Iterative approaches to corporate strategy foster collaborative thinking to further the overall value proposition.",
+        Email = "name@email.com"
+    };
+
+}
